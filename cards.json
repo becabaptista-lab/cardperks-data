@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "cards": [
     {
       "id": "amex-platinum",
@@ -23,9 +23,12 @@
         { "id": "amex-plat-global-entry", "title": "Global Entry / TSA PreCheck", "amount": 120, "cadence": "annual", "threshold": null },
         { "id": "amex-plat-lounge", "title": "Lounge Access (Centurion / Priority Pass)", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "amex-plat-status", "title": "Marriott Bonvoy & Hilton Gold Status", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "amex-plat-rental-status", "title": "Car Rental Privileges (Avis, Hertz, National)", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "amex-plat-cell", "title": "Cell Phone Protection", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "amex-plat-protections", "title": "Purchase, Return Protection & Extended Warranty", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "amex-plat-shoprunner", "title": "ShopRunner Membership", "amount": 0, "cadence": "annual", "threshold": null },
-        { "id": "amex-plat-guests", "title": "Complimentary Centurion Lounge Guests (2)", "amount": 0, "cadence": "annual", "threshold": 75000 }
+        { "id": "amex-plat-guests", "title": "Complimentary Centurion Lounge Guests (2)", "amount": 0, "cadence": "annual", "threshold": 75000 },
+        { "id": "amex-plat-delta-unlimited", "title": "Unlimited Delta Sky Club Visits", "amount": 0, "cadence": "annual", "threshold": 75000 }
       ]
     },
     {
@@ -39,8 +42,12 @@
         { "id": "amex-gold-dunkin", "title": "Dunkin' Credit", "amount": 7, "cadence": "monthly", "threshold": null },
         { "id": "amex-gold-resy", "title": "Resy Credit", "amount": 50, "cadence": "semiAnnual", "threshold": null },
         { "id": "amex-gold-thc", "title": "The Hotel Collection Credit (2+ nights)", "amount": 100, "cadence": "annual", "threshold": null },
+        { "id": "amex-gold-uber-one", "title": "Uber One Membership Credit (Limited-Time)", "amount": 96, "cadence": "oneTime", "threshold": null },
+        { "id": "amex-gold-hertz", "title": "Hertz Five Star Status", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "amex-gold-rental", "title": "Car Rental Loss & Damage Insurance", "amount": 0, "cadence": "annual", "threshold": null },
-        { "id": "amex-gold-baggage", "title": "Baggage Insurance Plan", "amount": 0, "cadence": "annual", "threshold": null }
+        { "id": "amex-gold-baggage", "title": "Baggage Insurance Plan", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "amex-gold-trip-delay", "title": "Trip Delay Insurance", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "amex-gold-protections", "title": "Purchase Protection & Extended Warranty", "amount": 0, "cadence": "annual", "threshold": null }
       ]
     },
     {
@@ -53,6 +60,7 @@
         { "id": "bcp-grocery", "title": "6% Back at U.S. Supermarkets (up to $6k/yr)", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "bcp-streaming", "title": "6% Back on Select U.S. Streaming", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "bcp-gas", "title": "3% Back on Gas & Transit", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "bcp-rental", "title": "Car Rental Loss & Damage Insurance", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "bcp-purchase", "title": "Purchase & Return Protection", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "bcp-warranty", "title": "Extended Warranty", "amount": 0, "cadence": "annual", "threshold": null }
       ]
@@ -75,7 +83,7 @@
       "annualFee": 795,
       "benefits": [
         { "id": "csr-travel", "title": "Travel Credit", "amount": 300, "cadence": "annual", "threshold": null },
-        { "id": "csr-edit", "title": "The Edit Hotel Credit (2 x $250)", "amount": 250, "cadence": "semiAnnual", "threshold": null },
+        { "id": "csr-edit", "title": "The Edit Hotel Credit (up to $250/booking, $500/yr)", "amount": 250, "cadence": "semiAnnual", "threshold": null },
         { "id": "csr-select-hotel-2026", "title": "Select Hotel Credit (2026 Only)", "amount": 250, "cadence": "annual", "threshold": null },
         { "id": "csr-dining", "title": "Exclusive Tables Dining Credit", "amount": 150, "cadence": "semiAnnual", "threshold": null },
         { "id": "csr-stubhub", "title": "StubHub & viagogo Credit", "amount": 150, "cadence": "semiAnnual", "threshold": null },
@@ -86,8 +94,12 @@
         { "id": "csr-dashpass", "title": "DoorDash DashPass Membership", "amount": 120, "cadence": "annual", "threshold": null },
         { "id": "csr-global-entry", "title": "Global Entry / TSA PreCheck / NEXUS", "amount": 120, "cadence": "annual", "threshold": null },
         { "id": "csr-lounge", "title": "Priority Pass & Sapphire Lounge Access", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "csr-ihg-plat", "title": "IHG One Rewards Platinum Elite Status", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "csr-designers", "title": "Reserve Travel Designers (up to $300/trip value)", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "csr-rental", "title": "Primary Rental Car Insurance", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "csr-trip", "title": "Trip Cancellation / Delay Insurance", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "csr-protections", "title": "Purchase, Return Protection & Extended Warranty", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "csr-emergency", "title": "Emergency Medical/Evacuation, Baggage & Roadside", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "csr-sw-credit", "title": "Southwest Chase Travel Credit", "amount": 500, "cadence": "annual", "threshold": 75000 },
         { "id": "csr-shops", "title": "The Shops at Chase Credit", "amount": 250, "cadence": "annual", "threshold": 75000 },
         { "id": "csr-ihg", "title": "IHG Diamond Elite Status", "amount": 0, "cadence": "annual", "threshold": 75000 },
@@ -104,8 +116,11 @@
         { "id": "csp-doordash", "title": "DoorDash Non-Restaurant Credit", "amount": 10, "cadence": "monthly", "threshold": null },
         { "id": "csp-hotel", "title": "Annual Chase Travel Hotel Credit", "amount": 50, "cadence": "annual", "threshold": null },
         { "id": "csp-boost", "title": "10% Anniversary Points Boost", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "csp-dashpass", "title": "Complimentary DoorDash DashPass", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "csp-rental", "title": "Primary Rental Car Insurance", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "csp-trip", "title": "Trip Cancellation / Interruption Insurance", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "csp-delay-evac", "title": "Trip Delay, Baggage Delay & Emergency Evacuation", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "csp-purchase", "title": "Purchase Protection", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "csp-warranty", "title": "Extended Warranty Protection", "amount": 0, "cadence": "annual", "threshold": null }
       ]
     },
@@ -243,10 +258,13 @@
         { "id": "vx-travel", "title": "Capital One Travel Credit", "amount": 300, "cadence": "annual", "threshold": null },
         { "id": "vx-miles", "title": "10,000 Anniversary Bonus Miles (~$100)", "amount": 100, "cadence": "annual", "threshold": null },
         { "id": "vx-global-entry", "title": "Global Entry / TSA PreCheck Credit", "amount": 120, "cadence": "annual", "threshold": null },
+        { "id": "vx-hotel-credits", "title": "Premier & Lifestyle Collection Hotel Credits", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "vx-lounge", "title": "Capital One & Priority Pass Lounge Access", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "vx-hertz", "title": "Hertz President's Circle Status", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "vx-rental", "title": "Primary Rental Car Insurance", "amount": 0, "cadence": "annual", "threshold": null },
-        { "id": "vx-cell", "title": "Cell Phone Protection", "amount": 0, "cadence": "annual", "threshold": null }
+        { "id": "vx-cell", "title": "Cell Phone Protection", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "vx-trip-return", "title": "Trip Cancellation / Delay & Return Protection", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "vx-guests", "title": "Complimentary Capital One Lounge Guests", "amount": 0, "cadence": "annual", "threshold": 75000 }
       ]
     },
     {

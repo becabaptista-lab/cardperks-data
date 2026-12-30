@@ -167,7 +167,7 @@
       "id": "united-club-infinite",
       "name": "United Club Infinite",
       "issuer": "Chase",
-      "annualFee": 525,
+      "annualFee": 695,
       "benefits": [
         { "id": "uci-club", "title": "United Club Membership", "amount": 650, "cadence": "annual", "threshold": null },
         { "id": "uci-global-entry", "title": "Global Entry / TSA PreCheck / NEXUS", "amount": 120, "cadence": "annual", "threshold": null },
